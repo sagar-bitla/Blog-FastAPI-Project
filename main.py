@@ -1,4 +1,3 @@
-from re import A
 
 from fastapi import FastAPI,Depends,HTTPException, Query
 from sqlalchemy.orm import Session, session
